@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Best Product Reviews</title>
+    <meta name="description" content="Honest reviews and recommendations of the best products on Amazon.">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+        h1, h2 {
+            color: #222;
+        }
+        .product {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        a.button {
+            display: inline-block;
+            background: #ff9900;
+            color: #000;
+            padding: 10px 15px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        footer {
+            font-size: 14px;
+            color: #555;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Best Product Reviews</h1>
+<p>We research and review top-rated products to help you make better buying decisions.</p>
+
+<div class="product">
+    <h2>Product Name #1</h2>
+    <p>Short honest review of the product. Explain why it’s useful and who it’s for.</p>
+    <a class="button" href="YOUR_AMAZON_AFFILIATE_LINK" target="_blank">Check Price on Amazon</a>
+</div>
+
+<div class="product">
+    <h2>Product Name #2</h2>
+    <p>Another product review. Keep it helpful and genuine.</p>
+    <a class="button" href="YOUR_AMAZON_AFFILIATE_LINK" target="_blank">View on Amazon</a>
+</div>
+
+<footer>
+    <p>
+        Disclaimer: As an Amazon Associate I earn from qualifying purchases.
+    </p>
+</footer>
+
+</body>
+</html>
